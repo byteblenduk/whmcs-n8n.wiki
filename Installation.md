@@ -1,4 +1,4 @@
-# Installing the Custom WHMCS Provisioning Module
+# Installing the n8n WHMCS Provisioning Module
 
 This guide will walk you through the process of installing the custom WHMCS provisioning module. Follow the steps below to ensure a smooth installation.
 
