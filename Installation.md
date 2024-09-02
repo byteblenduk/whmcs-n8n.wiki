@@ -12,7 +12,7 @@ Before you begin, ensure that you have the following:
 
 ## Step 1: Download the Module
 
-1. Download the latest version of the custom WHMCS provisioning module from the [Releases Page](#).
+1. Download the latest version of the custom WHMCS provisioning module from the [Releases Page](https://github.com/byteblenduk/whmcs-n8n/releases).
    - The module is packaged in a `.zip` file. Save this file to your local machine.
 
 *Note: Replace `#` with the actual link to your releases page when available.*
@@ -56,4 +56,4 @@ Before you begin, ensure that you have the following:
 
 By following these steps, you should have successfully installed and configured the custom WHMCS provisioning module. You can now use it to provision services automatically through your WHMCS system.
 
-[Download the latest release here](#)
+[Download the latest release here](https://github.com/byteblenduk/whmcs-n8n/releases)
