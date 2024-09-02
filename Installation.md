@@ -1,6 +1,6 @@
 # Installing the n8n WHMCS Provisioning Module
 
-This guide will walk you through the process of installing the custom WHMCS provisioning module. Follow the steps below to ensure a smooth installation.
+This guide will walk you through the process of installing the n8n WHMCS provisioning module. Follow the steps below to ensure a smooth installation.
 
 ## Prerequisites
 
@@ -8,11 +8,11 @@ Before you begin, ensure that you have the following:
 
 - Access to your WHMCS installation directory.
 - Administrator privileges to upload files to your WHMCS server.
-- The latest version of the custom provisioning module in a `.zip` format.
+- The latest version of the n8n provisioning module in a `.zip` format.
 
 ## Step 1: Download the Module
 
-1. Download the latest version of the custom WHMCS provisioning module from the [Releases Page](https://github.com/byteblenduk/whmcs-n8n/releases).
+1. Download the latest version of the n8n WHMCS provisioning module from the [Releases Page](https://github.com/byteblenduk/whmcs-n8n/releases).
    - The module is packaged in a `.zip` file. Save this file to your local machine.
 
 *Note: Replace `#` with the actual link to your releases page when available.*
@@ -38,7 +38,7 @@ Before you begin, ensure that you have the following:
 1. Navigate to `Setup > Products/Services > Products/Services`.
 2. Click **Create a New Product**.
 3. Select the appropriate **Product Group** and fill in the required details.
-4. Under the **Module Settings** tab, select the custom module from the dropdown.
+4. Under the **Module Settings** tab, select the n8n module from the dropdown.
 5. Configure any additional settings as required for the module.
 6. Click **Save Changes** to create the product.
 
@@ -54,6 +54,6 @@ Before you begin, ensure that you have the following:
 
 ## Conclusion
 
-By following these steps, you should have successfully installed and configured the custom WHMCS provisioning module. You can now use it to provision services automatically through your WHMCS system.
+By following these steps, you should have successfully installed and configured the n8n WHMCS provisioning module. You can now use it to provision services automatically through your WHMCS system.
 
 [Download the latest release here](https://github.com/byteblenduk/whmcs-n8n/releases)
